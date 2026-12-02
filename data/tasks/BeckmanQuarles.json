@@ -1,0 +1,23 @@
+{
+  "slug": "BeckmanQuarles",
+  "issue": "TuriMath/beckman-quarles-theorem#1",
+  "tier": 3,
+  "source": "Wikipedia, \"Beckman–Quarles theorem\"; F. S. Beckman and D. A. Quarles Jr., Proc. Amer. Math. Soc. 4 (1953) 810–815",
+  "statement_provenance": "blind-double",
+  "verdict": "proved",
+  "attempts": {"formalize_rounds": 1, "equiv": 1, "prove": 3},
+  "mathlib_lemmas": [
+    "reflection_sub",
+    "linearIndependent_option",
+    "LinearIndependent.span_eq_top_of_card_eq_finrank'",
+    "Submodule.finrank_add_finrank_orthogonal",
+    "Real.exists_int_int_abs_mul_sub_le",
+    "EuclideanSpace.dist_eq",
+    "parallelogram_law_with_norm",
+    "Isometry.of_dist_eq"
+  ],
+  "calibration": false,
+  "toolchain": "leanprover/lean4:v4.36.0",
+  "mathlib_rev": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "notes": "Own proof, not Beckman–Quarles' original. (1) Flip lemma (Flip.lean): if f preserves the distances among the d vertices of a facet simplex and from an apex to them, then f either collapses the apex and its mirror image or preserves their distance. Proved with Gram matrices plus a dimension count. (2) Exclusion (Metric.lean): a collapse is impossible if some preserved r in (0, 2t] with r ≠ t exists. (3) Ratio rules (Rules.lean, Plane.lean): preserved distances are closed under multiplication by D = sqrt(2(d+1)/d) and by 2D^j/d (for d >= 3). For d = 2 the factors are sqrt(11/3) and sqrt(1/3), from a non-isosceles flip; isosceles flips alone stay in sqrt of integers in the plane. (4) Density (Density.lean): two multiplicatively independent ratios g1 > 1 > g2 give a dense set, via Dirichlet approximation. (5) Finish: preserving a dense set of distances gives the upper bound by an isosceles midpoint and the lower bound by a collinear extension, hence Isometry. Hardest parts: the exclusion step, where a small new distance needs a preserved witness at most 2t (fixed by choosing j with D^j >= d/4), and the d = 2 case needing a non-isosceles configuration. The first prove turn only wrote a plan."
+}
