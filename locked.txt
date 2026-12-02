@@ -1,1 +1,4 @@
 # sha256  path. Statements locked after their A<->B PR merged. Lines are only ever added (scripts/gate.py, check 6).
+21ce356ad492f4aec187ed9c2fe00c7ea55381716fdacf56dc6792902d423ac9  Theorems/BeckmanQuarles/A.lean
+cb115ba29cfb1836c4aeb926b726d34ad4885a7956dbbd96fa863e57e8dfcfdd  Theorems/BeckmanQuarles/B.lean
+aaa8ccec61e2177c38db605ff7fdf0eb3dae3105d090025608772e5b40b0f6f0  Theorems/BeckmanQuarles/Equiv.lean
